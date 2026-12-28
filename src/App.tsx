@@ -14,11 +14,7 @@ type Report = {
 function App() {
   const [view, setView] = useState<'list' | 'map'>('list');
   const [search, setSearch] = useState('');
-  const [reports, setReports] = useState<Report[]>([
-    { id: 1, line: '947', direction: 'ירושלים ← חיפה', location: 'תחנה מרכזית חיפה', time: 'לפני 3 דקות', confirmations: 4 },
-    { id: 2, line: '18', direction: 'מרכזית המפרץ ← קריית אתא', location: 'צומת קריית אתא', time: 'לפני 7 דקות', confirmations: 2 },
-    { id: 3, line: '480', direction: 'ירושלים ← תל אביב', location: 'מחלף לטרון', time: 'לפני 12 דקות', confirmations: 6 },
-  ]);
+  const [reports, setReports] = useState<Report[]>([]);
 
   const [showReport, setShowReport] = useState(false);
   const [newLine, setNewLine] = useState('');
