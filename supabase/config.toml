@@ -1,0 +1,4 @@
+project_id = "rav-pekeach"
+
+[functions.reports]
+verify_jwt = false
